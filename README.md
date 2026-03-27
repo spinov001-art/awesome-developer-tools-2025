@@ -63,6 +63,16 @@ Template: [GitHub Action Scraper](https://github.com/Spinov001/github-action-scr
 - [Awesome Python Automation](https://github.com/Spinov001/awesome-python-automation) — Python tools & libs
 - [Awesome Government APIs](https://github.com/Spinov001/awesome-government-apis) — Free government data
 
+
+
+---
+
+## Author
+
+Built by Alex Spinov — production-grade web scrapers and data tools.
+
+- [88+ scrapers on Apify](https://apify.com/knotless_cadence) | Email: **spinov001@gmail.com**
+
 ## License
 
 MIT — [Spinov001](https://github.com/Spinov001)
