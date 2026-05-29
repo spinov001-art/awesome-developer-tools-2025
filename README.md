@@ -43,6 +43,7 @@ All-in-one client: [python-data-fetcher](https://github.com/Spinov001/python-dat
 | [Claude Code](https://claude.ai/code) | AI coding assistant |
 | [Cursor](https://cursor.com/) | AI-powered IDE |
 | [Continue.dev](https://continue.dev/) | Open source AI coding |
+| [codex-profiles](https://github.com/Ducksss/codex-profiles) | Switch Codex CLI/Desktop accounts with isolated `CODEX_HOME` profiles |
 | [MCP Servers](https://github.com/Spinov001/awesome-mcp-servers) | Connect AI to any tool |
 
 ## Automation
