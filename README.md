@@ -40,6 +40,7 @@ All-in-one client: [python-data-fetcher](https://github.com/Spinov001/python-dat
 
 | Tool | What It Does |
 |------|-------------|
+| [Agent QA](https://github.com/vostride/agent-qa) | Natural-language web and mobile QA through a CLI and MCP server |
 | [Claude Code](https://claude.ai/code) | AI coding assistant |
 | [Cursor](https://cursor.com/) | AI-powered IDE |
 | [Continue.dev](https://continue.dev/) | Open source AI coding |
