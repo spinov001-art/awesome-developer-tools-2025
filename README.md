@@ -62,6 +62,7 @@ Template: [GitHub Action Scraper](https://github.com/Spinov001/github-action-scr
 - [Awesome Scraping APIs](https://github.com/Spinov001/awesome-scraping-apis) — Structured data sources
 - [Awesome Python Automation](https://github.com/Spinov001/awesome-python-automation) — Python tools & libs
 - [Awesome Government APIs](https://github.com/Spinov001/awesome-government-apis) — Free government data
+- [FeeGuard](https://feeguard.dev) — Checks Stripe Connect refunds and disputes for unreversed transfers, unadjusted application fees, and uncovered platform losses.
 
 
 
