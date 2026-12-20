@@ -44,6 +44,7 @@ All-in-one client: [python-data-fetcher](https://github.com/Spinov001/python-dat
 | [Cursor](https://cursor.com/) | AI-powered IDE |
 | [Continue.dev](https://continue.dev/) | Open source AI coding |
 | [MCP Servers](https://github.com/Spinov001/awesome-mcp-servers) | Connect AI to any tool |
+| [ReMynd](https://remyndai.com) | Local photographic memory for your Mac and your AI agents. |
 
 ## Automation
 
